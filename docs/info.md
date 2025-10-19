@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+OR, AND and NAND gates were used to connect to input 0, input 1, input 2 and input 3
 
 ## How to test
 
-Explain how to use your project
+Set the inputs and check the outputs with the On and Off buttons
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+N/A
